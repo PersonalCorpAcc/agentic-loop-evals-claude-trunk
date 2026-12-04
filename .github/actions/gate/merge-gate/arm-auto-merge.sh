@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/gate/merge-gate/arm-auto-merge.sh. Profile digest: 96715e1e83ca. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/gate/merge-gate/arm-auto-merge.sh. Profile digest: db6f6d45d2c6. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # A rule is holding the pull request, and a rule can still be satisfied (FR-080): mark it
 # ready, so the forge merges it when the required review or check arrives.
